@@ -1,1 +1,6 @@
-This project is a lab exercise for my Software Engineering class.
+Based on this lab, why is using branches a powerful and safe way for a team of
+software engineers to collaborate on a single project? What problems might it
+prevent?
+
+Using branches is a powerful and safe way for a team of software engineers to collaborate because it allows each developer to work on a new feature or change independently without affecting the main to assure a stable project. In this project itself the feature/add-reflection branch made it possible to add and test a new file without risking changes to the main.
+Branches prevent the risk of accidentally breaking the main codebase, especially when multiple developers are working at the same time. If something goes wrong in the feature branch it can be isolated and fixed easily without impacting others. Branches also help avoid merge conflicts and lost work by keeping changes organized and separated until they are ready to be merged.
